@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatva Restaurant &amp; Bar | The T Hotels</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playball&display=swap');
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Shared layout for both halves */
+        .section {
+            flex: 1;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+
+        /* Tatva Restaurant Theme (Top) */
+        .tatva-restaurant-theme {
+            background-color: #F8B127; /* Mustard Yellow */
+            color: #38104E; /* Dark Purple */
+        }
+
+        /* Tatva Bar Theme (Bottom) */
+        .tatva-bar-theme {
+            background-color: #38104E; /* Dark Purple */
+            color: #ffffff; /* White text */
+        }
+
+        /* Typography */
+        .logo-text {
+            font-family: 'Playball', cursive;
+            font-size: 56px;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .logo-sub {
+            font-size: 24px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin: 5px 0 15px 0;
+        }
+
+        .bar-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 28px;
+            letter-spacing: 4px;
+            color: #F8B127;
+            margin: 0;
+        }
+
+        .bar-sub {
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #F8B127;
+            margin: 5px 0 15px 0;
+        }
+
+        .dining-text {
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            font-size: 13px;
+            line-height: 1.5;
+            max-width: 500px;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        /* Buttons */
+        .menu-btn {
+            display: inline-block;
+            width: 80%;
+            max-width: 250px;
+            padding: 14px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: transform 0.2s ease;
+        }
+
+        .menu-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* Button specific colors to contrast with their backgrounds */
+        .food-btn {
+            background-color: #38104E; 
+            color: #F8B127; 
+            border: 2px solid #38104E;
+        }
+
+        .bar-btn {
+            background-color: #F8B127; 
+            color: #38104E; 
+            border: 2px solid #F8B127;
+        }
+
+        /* Tagline at the very bottom */
+        .tagline {
+            font-family: 'Playball', cursive;
+            color: #F8B127;
+            font-size: 32px;
+            margin-top: 25px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- TATVA RESTAURANT SECTION -->
+    <div class="section tatva-restaurant-theme">
+        <h1 class="logo-text">TATVA</h1>
+        <h2 class="logo-sub">RESTAURANT</h2>
+        <div class="dining-text">Multicuisine All Day Dining</div>
+        
+        <p class="description">
+            Located within the opulent confines of The T Hotel, Pune - Tatva Restaurant offers an exceptional all-day dining experience that tantalizes the senses. A menu that celebrates both Indian and global cuisines, our guests are treated to a diverse selection of dishes, all meticulously prepared by a team of expert chefs.
+        </p>
+
+        <!-- Button immediately follows the first paragraph with #view=FitH to prevent zooming out -->
+        <a href="The T Hotels Food Menu 291124.pdf#view=FitH" class="menu-btn food-btn">🍽️ Food Menu</a>
+    </div>
+
+    <!-- TATVA BAR SECTION -->
+    <div class="section tatva-bar-theme">
+        <h1 class="bar-logo">TATVA</h1>
+        <h1 class="bar-logo" style="font-weight: 300;">BAR</h1>
+        <div class="bar-sub">BBQ & SEAFOOD SPECIALTY</div>
+        
+        <p class="description" style="color: rgba(255,255,255,0.9);">
+            At Tatva Bar, we whip up a delicious concoction of seafood delights, sizzling barbecue, crafty cocktails, and entertainment that'll have you grooving in your seat!
+        </p>
+
+        <!-- Button immediately follows the first paragraph with #view=FitH to prevent zooming out -->
+        <a href="The T Hotels Bar Menu 291124.pdf#view=FitH" class="menu-btn bar-btn">🍸 Bar Menu</a>
+
+        <div class="tagline">relax. rejuvenate. rejoice.</div>
+    </div>
+
+</body>
+</html>
